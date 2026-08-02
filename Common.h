@@ -3,6 +3,7 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/constants.hpp>
 #include <cmath>
+#include <glm/ext.hpp>
 
 inline constexpr float PI = glm::pi<float>();
 using Vector3f = glm::vec3;

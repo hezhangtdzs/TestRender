@@ -1,12 +1,11 @@
 #pragma once
 #include "Common.h"
 #include <atomic>
+#include "Camera.h"
+
 class Render {
 public:
-	Render(int width, int height) :
-		mViewportWidth(width),
-		mViewportHeight(height) 
-	{};
+	Render(int width, int height);
 	~Render() = default;
 	void run();
 private:
@@ -18,4 +17,6 @@ private:
 	uint32_t* mBuffer = nullptr;
 	int mViewportWidth = 800;
 	int mViewportHeight = 600;
+
+	Camera mCamera;
 };
